@@ -26,7 +26,7 @@
 
 ## インストール
 
-1. [WindowKeeper.dmg をダウンロード](https://github.com/DrHac-GH/windowkeeper-releases/releases/latest/download/WindowKeeper.dmg)します（以前の版は [Releases](https://github.com/DrHac-GH/windowkeeper-releases/releases) にあります）。
+1. [WindowKeeper.dmg をダウンロード](https://github.com/DrHac-GH/windowkeeper-releases/releases/latest/download/WindowKeeper.dmg)します。
 2. 開いて、`WindowKeeper` を「アプリケーション」フォルダへドラッグします。
 3. 「アプリケーション」から WindowKeeper を起動します。メニューバーにウインドウの形のアイコンが出ます。
 
